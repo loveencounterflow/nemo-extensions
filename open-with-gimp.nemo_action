@@ -1,0 +1,10 @@
+[Nemo Action]
+Active=true
+Name=Open with _GIMP
+Comment=Run GIMP to edit file
+Icon-Name=archive-extract
+Exec=gimp %F
+Selection=Any
+Extensions=any;
+Quote=double
+

@@ -1,0 +1,9 @@
+[Nemo Action]
+Active=true
+Name=Open with _Sublime Text
+Comment=Run Sublime Text to edit file
+Icon-Name=archive-extract
+Exec=/opt/sublime_text/sublime_text %F
+Selection=Any
+Extensions=any;
+Quote=single
