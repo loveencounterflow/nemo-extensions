@@ -1,6 +1,6 @@
 [Nemo Action]
 Active=true
-Name=Copy here _Z
+Name=_2 Copy files on clipboard here
 Comment=Copy the file on the clipboard to this location
 Icon-Name=archive-extract
 Exec=/home/flow/jzr/nemo-extensions/copy-here %F
@@ -8,4 +8,5 @@ Exec=/home/flow/jzr/nemo-extensions/copy-here %F
 Selection=Any
 Extensions=any;
 Quote=double
+Accel=<Shift><Ctrl>v
 
